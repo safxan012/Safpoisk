@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <meta name="description" content="SAFпоиск — простой и удобный поиск в интернете.">
+  <title>SAFпоиск — найди своё</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="https://images.google.com/" aria-label="Картинки">Картинки</a>
+    <a href="https://news.google.com/" aria-label="Новости">Новости</a>
+    <div class="avatar" aria-label="SAFпоиск">М</div>
+  </header>
+  <main>
+    <div class="brand" aria-label="SAFпоиск"><span class="mark">⌕</span><span>SAFпоиск</span></div>
+    <p class="tagline">Найди то, что ищешь</p>
+    <form class="search" action="https://www.google.com/search" method="get" role="search">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" name="q" placeholder="Поиск в интернете…" aria-label="Поиск в интернете" autofocus>
+      <button type="submit">Найти</button>
+    </form>
+    <p class="hint">Нажми Enter или кнопку «Найти»</p>
+    <section aria-label="Полезные сайты">
+      <h2>Полезные сайты</h2>
+      <div class="tiles">
+        <a class="tile" href="https://www.youtube.com/"><span class="icon">▶</span><span><b>YouTube</b><small>Видео</small></span></a>
+        <a class="tile" href="https://maps.google.com/"><span class="icon">⌖</span><span><b>Карты</b><small>Места и маршруты</small></span></a>
+        <a class="tile" href="https://mail.google.com/"><span class="icon">✉</span><span><b>Почта</b><small>Электронная почта</small></span></a>
+        <a class="tile" href="https://translate.google.com/"><span class="icon">文</span><span><b>Переводчик</b><small>Перевод текста</small></span></a>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> SAFпоиск</span><a href="https://policies.google.com/privacy">Конфиденциальность поиска</a></footer>
+  <script src="app.js" defer></script>
+</body>
+</html> 
+
+
+
+
